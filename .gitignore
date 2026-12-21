@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+backend/database/*
+!backend/database/README.md
+backend/backup/
+backend/public/session/
+backend/auth_info_baileys/
+backend/ANGKASA/
+.DS_Store
