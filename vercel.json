@@ -1,20 +1,57 @@
 {
+  
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://YOUR_BACKEND_DOMAIN/api/:path*" },
-    { "source": "/auth", "destination": "https://YOUR_BACKEND_DOMAIN/auth" },
-    { "source": "/execution", "destination": "https://YOUR_BACKEND_DOMAIN/execution" },
-    { "source": "/panel", "destination": "https://YOUR_BACKEND_DOMAIN/panel" },
-    { "source": "/login", "destination": "https://YOUR_BACKEND_DOMAIN/login" },
-    { "source": "/logout", "destination": "https://YOUR_BACKEND_DOMAIN/logout" },
-    { "source": "/static/:path*", "destination": "https://YOUR_BACKEND_DOMAIN/static/:path*" }
+    
+    { "source": "/api/:path*", "destination": "http://sxthackers.lakiyastore.buzz:2004/api/:path*" },
+    
+    { "source": "/auth", "destination": "http://sxthackers.lakiyastore.buzz:2004/auth" },
+    
+    { "source": "/execution", "destination": "http://sxthackers.lakiyastore.buzz:2004/execution" },
+    
+    { "source": "/panel", "destination": "http://sxthackers.lakiyastore.buzz:2004/panel" },
+    
+    { "source": "/login", "destination": "http://sxthackers.lakiyastore.buzz:2004/login" },
+    
+    { "source": "/logout", "destination": "http://sxthackers.lakiyastore.buzz:2004/logout" },
+    
+    { "source": "/static/:path*", "destination": "http://sxthackers.lakiyastore.buzz:2004/static/:path*" }
+    
   ],
+  
   "headers": [
+    
     {
+      
       "source": "/(.*)",
+      
       "headers": [
+        
         { "key": "X-Content-Type-Options", "value": "nosniff" },
+        
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        
       ]
+      
     }
+    
   ]
+  
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
